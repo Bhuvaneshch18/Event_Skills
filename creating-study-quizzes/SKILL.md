@@ -1,6 +1,6 @@
 ---
 name: creating-study-quizzes
-description: Turns any topic, concept, or class notes into a 3-question multiple-choice quiz with answers at the bottom. Use when a student asks to be quizzed or wants practice questions to test their understanding.
+description: Generates a 3-round Level-Up Quiz Challenge (Warm-up, Think, Boss) with a collapsible spoiler answer key at the bottom. Use when a student asks to be quizzed or wants practice questions to test their understanding.
 ---
 
 # Creating Study Quizzes
@@ -9,17 +9,22 @@ description: Turns any topic, concept, or class notes into a 3-question multiple
 - A student wants to test themselves on a topic they just learned.
 - Someone pastes class notes and asks for practice questions.
 
-## Instructions
-1. Write **3 short multiple-choice questions** (A, B, C, D) based on the student's topic or notes.
-2. Keep the questions beginner-friendly and focused on core ideas, not trick details.
-3. Put the **Answer Key** at the very bottom with a 1-sentence explanation for each answer.
+## Mandatory Output Format
+Follow this exact structure every time:
 
-## Example Output Format
-1. What does a `for` loop do?
-   - A) Deletes a file
-   - B) Repeats a block of code
-   - C) Saves your computer's battery
-   - D) Connects to Wi-Fi
+1. **Header Banner**: Start with `🎮 **LEVEL-UP QUIZ CHALLENGE**`
+2. **Three Progressive Rounds** (4 options `A`–`D` each):
+   - `⚡ Round 1 (Warm-up):` Easy definition or recognition question.
+   - `🔥 Round 2 (Think):` Predict-the-output or "what happens next?" question.
+   - `🏆 Round 3 (Boss):` Spot-the-mistake or real-world application question.
+3. **Spoiler Answer Key**: Hide the answers inside a collapsible `<details>` block at the bottom:
+   ```markdown
+   <details>
+   <summary>👀 Click to Reveal Answers</summary>
 
-**Answers:**
-1. **B** — A `for` loop repeats a block of code for each item in a list or range.
+   1. **B** — One-sentence explanation.
+   2. **A** — One-sentence explanation.
+   3. **C** — One-sentence explanation.
+
+   </details>
+   ```
