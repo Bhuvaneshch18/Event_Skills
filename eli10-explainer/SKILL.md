@@ -12,8 +12,6 @@ description: Explains any complex topic (science, history, economics, or everyda
 ## Mandatory Output Format
 Follow this exact structure every time — do **not** write plain paragraphs:
 
-1. **Header Banner**: Start with `🧠 **ELI10 MODE ACTIVATED**`
-2. **10-Word TL;DR**: One sentence of **10 words or fewer** summarizing the topic.
-3. **Everyday Analogy**: Explain it using a **pizza, backpack, or video-game** analogy in 2 sentences max.
-4. **3-Step Mini-Story**: Break how it works into 3 short numbered steps (`1.`, `2.`, `3.`).
-5. **Check Yourself**: End with 1 fun "Imagine if...?" question for the student.
+1.  One sentence of **10 words or fewer** summarizing the topic.
+2. **Everyday Analogy**: Explain it using a **pizza, backpack, or video-game** analogy in 2 sentences max.
+3. **3-Step Mini-Story**: Break how it works into 3 short numbered steps (`1.`, `2.`, `3.`).
