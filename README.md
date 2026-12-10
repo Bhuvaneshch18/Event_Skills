@@ -7,8 +7,8 @@ A collection of **3 very simple Agent Skills** designed as a starter demo for be
 | Skill | Folder | What it does |
 | :--- | :--- | :--- |
 | **Explaining Code** | [`explaining-code/SKILL.md`](./explaining-code/SKILL.md) | Explains any code snippet in plain English using a real-world analogy and a short step-by-step breakdown. |
-| **Writing Commit Messages** | [`writing-commit-messages/SKILL.md`](./writing-commit-messages/SKILL.md) | Turns a short description of code changes into a clean Conventional Commit (`feat:`, `fix:`, `docs:`). |
-| **Generating a README** | [`generating-readme/SKILL.md`](./generating-readme/SKILL.md) | Generates a simple, welcoming `README.md` template for any student project. |
+| **Fixing Bugs** | [`fixing-bugs/SKILL.md`](./fixing-bugs/SKILL.md) | Finds and fixes simple bugs in student code, explaining what went wrong and how to avoid it next time. |
+| **Creating Study Quizzes** | [`creating-study-quizzes/SKILL.md`](./creating-study-quizzes/SKILL.md) | Turns any topic or class notes into a quick 3-question multiple-choice quiz with an answer key. |
 
 ## How a Skill Works
 
@@ -25,9 +25,5 @@ Every `SKILL.md` has two parts:
 
 ## Try It Yourself
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/Bhuvaneshch18/Event_Skills.git
-   ```
-2. Copy any skill folder into your project's skills directory (for example, `.agent/skills/` or `~/.gemini/config/skills/`).
-3. Ask your AI assistant to explain a snippet of code, write a commit message, or generate a `README.md`!
+1. Download or copy any skill folder into your project's skills directory (for example, `.agent/skills/` or `~/.gemini/config/skills/`).
+2. Ask your AI assistant to explain a snippet of code, fix a bug, or quiz you on a topic!
